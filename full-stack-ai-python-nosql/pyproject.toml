@@ -41,6 +41,8 @@ dependencies = [
     "uvicorn>=0.38.0",
     "openai==2.54.0",
     "prometheus-client==0.26.0",
+    "psycopg[binary,pool]>=3.3.6",
+    "pgvector>=0.5.1",
 ]
 
 [tool.uv]
